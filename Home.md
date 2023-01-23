@@ -1,2 +1,0 @@
-**# SISTEMAS OPERATIVOS **
-Subtemas
